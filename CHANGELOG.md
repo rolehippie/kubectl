@@ -1,5 +1,14 @@
 # Changelog
 
+## [2.13.0](https://github.com/rolehippie/kubectl/compare/v2.12.1...v2.13.0) (2026-12-21)
+
+* automated readme update [skip ci] ([234978d](https://github.com/rolehippie/kubectl/commit/234978d346831195bf2e3cdd4470cb2f89efb642))
+
+### Dependencies
+
+* **minor:** update dependency kubernetes/kubernetes to v1.38.0 ([#104](https://github.com/rolehippie/kubectl/issues/104)) ([3219efe](https://github.com/rolehippie/kubectl/commit/3219efec81bc27a254734b21f9161ffcfbd0fc18))
+* **mise:** update dependency prek to v0.6.2 ([#105](https://github.com/rolehippie/kubectl/issues/105)) ([6080e35](https://github.com/rolehippie/kubectl/commit/6080e352cbaf10f25f1387665c006864271e0321))
+
 ## [2.12.1](https://github.com/rolehippie/kubectl/compare/v2.12.0...v2.12.1) (2026-12-15)
 
 * automated readme update [skip ci] ([fd15d0e](https://github.com/rolehippie/kubectl/commit/fd15d0e9a566c18a1861f612d75a329e5440d151))
